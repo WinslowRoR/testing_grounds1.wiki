@@ -241,9 +241,6 @@ stage:add_interactable(ints)
 | Item Shop (Equipment) | shopEquipment
 | Temporary Item Vendor | vendor
 
-
-
-
 <br><br>
 
 <a name="add_interactable_loop"></a>
@@ -285,6 +282,53 @@ Adds the monster card(s) to the stage's spawn pool.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `...`         | Card ID(s), Card string identifier(s), <br>Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+
+**List of all available Enemies in the game**
+
+|  **Enemy**  |  **Internal Name**  |
+| ------------- | -------- |
+| Lemurian | lemurian
+| Stone Golem | golem
+| Snow Golem | snowGolem
+| Shining Golem | shiningGolem
+| Jellyfish | jellyfish
+| Lesser Wisp | wisp
+| Greater Wisp | greaterWisp
+| Colossus | colossus
+| Wandering Vagrant | wanderingVagrant
+| Magma Worm | magmaWorm
+| Sand Crab | crab
+| Imp | imp
+| Mushrum | mushrum
+| Ancient Wisp | ancientWisp
+| Bighorn Bison | bison
+| Clay Man | clayMan 
+| Mechanical Spider | spider
+| Evolved Lemurian | evolvedLemurian
+| Toxic Beast | toxicBeast
+| Cremator | cremator
+| Child | child
+| Parent | parent
+| Archer Bug | archerBug
+| Scavenger | scavenger
+| Temple Guard | templeGuard
+| Imp Overlord | impOverlord
+| Elder Lemurian | elderLemurian
+| Spitter | spitter
+| Gup | gup
+| Archaic Wisp | archaicWisp
+| Young Vagrant | youngVagrant
+| Whorl | whorl
+| Ifrit | ifrit
+| Macrobe | macrobe
+| Trokk | trokk
+| Lemurian Cavalry | lemrider
+| Swift | swift
+| Macrobic Predator | macroPredator
+| Lynx Totem | lynxTribe
+| Tuber | tuber
+| Bramble | bramble
+| UNUSED Tardigrade | tardigrade
 
 <br><br>
 
